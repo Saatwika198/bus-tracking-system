@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Bus Tracking System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1 class="title">🚌 Bus Tracking Dashboard</h1>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Total Buses</h3>
+<p id="busCount">0</p>
+</div>
+
+</div>
+
+<div class="controls">
+
+<input id="searchBox" placeholder="Search Bus Number" onkeyup="searchBus()">
+
+<select id="routeFilter" onchange="filterRoute()">
+<option value="all">All Routes</option>
+<option value="Route 1">Route 1</option>
+<option value="Route 2">Route 2</option>
+<option value="Route 3">Route 3</option>
+<option value="Route 4">Route 4</option>
+<option value="Route 5">Route 5</option>
+<option value="Route 6">Route 6</option>
+<option value="Route 7">Route 7</option>
+<option value="Route 8">Route 8</option>
+<option value="Route 9">Route 9</option>
+<option value="Route 10">Route 10</option>
+</select>
+
+</div>
+
+<h2>Add New Bus</h2>
+
+<div class="form">
+
+<input id="bus_number" placeholder="Bus Number">
+<input id="driver_name" placeholder="Driver Name">
+<input id="driver_phone" placeholder="Driver Phone">
+<input id="route" placeholder="Route">
+<input id="start_time" type="time">
+
+<button onclick="addBus()">Add Bus</button>
+
+</div>
+
+<h2>Bus List</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Bus</th>
+<th>Driver</th>
+<th>Phone</th>
+<th>Route</th>
+<th>Start</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody id="busTable"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
